@@ -5,7 +5,7 @@ A Python project with two Monte Carlo simulations: possible future stock prices 
 
 **Install the libraries with:** pip install numpy matplotlib
 
-## Program 1" Stock price simulation (MonteCarlo.py)
+## Program 1: Stock price simulation (MonteCarlo.py)
 
 Run with 'python MontCarlo.py'
 
